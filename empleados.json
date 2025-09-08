@@ -1,0 +1,23 @@
+[
+  {
+    "cedula": "01010101",
+    "nombre": "Ana Torres",
+    "sueldo": 1000.0,
+    "departamento": "Ventas",
+    "cargo": "Asesora"
+  },
+  {
+    "cedula": "02020202",
+    "nombre": "Luis Pérez",
+    "sueldo": 1200.0,
+    "departamento": "Sistemas",
+    "cargo": "Analista"
+  },
+  {
+    "cedula": "0927537254",
+    "nombre": "carlos lopez",
+    "sueldo": 1000.0,
+    "departamento": "laboratorio",
+    "cargo": "doctora"
+  }
+]
